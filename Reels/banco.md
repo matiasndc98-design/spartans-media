@@ -5,7 +5,7 @@ Archivos en `Por_subir/` (nombre con la fecha en que tocan). Cuando se entrega, 
 
 ## Pendientes
 
-(vacío: crear un reel nuevo de un tipo distinto al último, stop motion)
+(vacío: crear un reel nuevo de un tipo distinto al último, cambio de foco / rack focus)
 
 ## Publicados
 - 11 oct · Publicados/2026-10-11_nuevo_stock.mp4 (subido a mano por el dueño)
@@ -242,3 +242,14 @@ Mándaselo a quien entrena contigo. Guárdalo. 📌
 Guaraná Shot: contiene cafeína (200 mg por shot). No apto para menores ni embarazadas.
 
 #gym #suplementoschile #proteina #caldera #copiapo
+- 3 dic · 6 PM · Publicados/2026-12-03_todos_los_dias.mp4 (cambio de foco / rack focus, 15 s) · entregado el 2 dic. Texto:
+
+¿Qué tomas todos los días? 🏛️ Lo básico, en foco.
+
+Multivitamínico USN (2 tabletas · 30 porciones) · Omega 3 USN (1000 mg · 90 cápsulas) · Creatina USN (5 g · 60 porciones) · Dymatize ISO 100 (25 g por scoop).
+
+Pídelo por DM. Delivery en Caldera $1.500.
+
+Mándaselo a quien entrena contigo. Guárdalo. 📌
+
+#gym #suplementoschile #creatina #caldera #copiapo
