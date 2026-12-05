@@ -5,7 +5,7 @@ Archivos en `Por_subir/` (nombre con la fecha en que tocan). Cuando se entrega, 
 
 ## Pendientes
 
-(vacío: crear un reel nuevo de un tipo distinto al último, cambio de foco / rack focus)
+(vacío: crear un reel nuevo de un tipo distinto al último, máscara de texto / zoom a través de la palabra)
 
 ## Publicados
 - 11 oct · Publicados/2026-10-11_nuevo_stock.mp4 (subido a mano por el dueño)
@@ -249,6 +249,15 @@ Guaraná Shot: contiene cafeína (200 mg por shot). No apto para menores ni emba
 Multivitamínico USN (2 tabletas · 30 porciones) · Omega 3 USN (1000 mg · 90 cápsulas) · Creatina USN (5 g · 60 porciones) · Dymatize ISO 100 (25 g por scoop).
 
 Pídelo por DM. Delivery en Caldera $1.500.
+
+Mándaselo a quien entrena contigo. Guárdalo. 📌
+
+#gym #suplementoschile #creatina #caldera #copiapo
+- 5 dic · 10 AM · Publicados/2026-12-05_fin_de_semana_tambien.mp4 (máscara de texto / zoom a través de la palabra, 15 s) · entregado el 4 dic. Texto:
+
+¿El fin de semana también? Sí. Lo básico es todos los días: 5 g de creatina, tu scoop, tus vitaminas y tu omega. 🏛️
+
+Pídelo por DM 📩 Delivery en Caldera $1.500 · envíos a todo Chile.
 
 Mándaselo a quien entrena contigo. Guárdalo. 📌
 
