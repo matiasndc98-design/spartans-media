@@ -78,3 +78,14 @@
   1. Se mantienen los 4 días automáticos. Para martes y jueves, pedirle al dueño activar el robot gratis (IG_TOKEN e IG_USER_ID) junto con el sí/no de los reels.
   2. Panorámico del vie 27: portada con una comparación numérica (días o entrenamientos que dura cada envase), como "Cuatro creatinas".
   3. Cambiar el llamado: "Mándaselo a quien entrena contigo. Guárdalo." en vez de preguntas, para buscar envíos.
+
+## Lunes 7 dic 2026 · semana 30 nov–6 dic (vs 23–29 nov)
+
+- **Sin datos esta semana: Instagram está desconectado de Metricool.** La marca figura "sin redes conectadas" y Metricool devuelve 0 o vacío en todo (seguidores, alcance, visualizaciones, publicaciones, reels, historias), incluso para semanas que antes sí tenían datos. No hay números que comparar; no se inventan. (El informe del lun 30 nov no se generó.)
+- Lo único verificable (planificador de Metricool): salieron solos y quedaron "Publicado" el carrusel "Energía. Para entrenar." (lun 23), la foto Lipo 6 "Energía. En negro." (mié 25) y el panorámico "De 30 a 200 días" (vie 27). Desde la foto "Proteína. Al paso." (sáb 28) y el carrusel "Un día. Lo básico." (lun 30) todo queda en ERROR "Instagram was disconnected". Diciembre: 0 de 20 publicaciones usadas.
+- **Mejor (última señal disponible):** el panorámico "De 30 a 200 días" (vie 27) se publicó solo con una comparación numérica en la portada, el formato que dio el mejor resultado del período ("Cuatro creatinas", 91 personas). Su alcance ya no se puede leer.
+- **Peor:** la semana completa del 30 nov al 6 dic: todo se entregó a mano y no hay confirmación de que el dueño lo haya subido. Los días sin publicación automática venían en 4–6 personas, así que es probable que la cuenta haya quedado casi sin alcance.
+- **Ajustes para esta semana (7–13 dic, creatina), ya en CLAUDE.md:**
+  1. Reconectar Instagram en Metricool es lo primero: cada "QUÉ SUBIR MAÑANA" abre con ese pedido y el enlace. Apenas vuelva, se reanudan lun/mié/vie/sáb 10 AM automáticos.
+  2. Medir a mano mientras tanto: captura de Estadísticas de Instagram (7 días) el domingo y "subido" cada día; si no confirma en 3 días, se repite la pieza no confirmada en vez de hacer una nueva.
+  3. La primera pieza automática al reconectar será un panorámico con número comparativo en la portada; se mantiene el llamado "Mándaselo a quien entrena contigo. Guárdalo."
