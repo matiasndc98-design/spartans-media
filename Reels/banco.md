@@ -5,7 +5,7 @@ Archivos en `Por_subir/` (nombre con la fecha en que tocan). Cuando se entrega, 
 
 ## Pendientes
 
-(vacío: crear un reel nuevo de un tipo distinto al último, máscara de texto / zoom a través de la palabra)
+(vacío: crear un reel nuevo de un tipo distinto al último, ranking con contador / odómetro)
 
 ## Publicados
 - 11 oct · Publicados/2026-10-11_nuevo_stock.mp4 (subido a mano por el dueño)
@@ -256,6 +256,20 @@ Mándaselo a quien entrena contigo. Guárdalo. 📌
 - 5 dic · 10 AM · Publicados/2026-12-05_fin_de_semana_tambien.mp4 (máscara de texto / zoom a través de la palabra, 15 s) · entregado el 4 dic. Texto:
 
 ¿El fin de semana también? Sí. Lo básico es todos los días: 5 g de creatina, tu scoop, tus vitaminas y tu omega. 🏛️
+
+Pídelo por DM 📩 Delivery en Caldera $1.500 · envíos a todo Chile.
+
+Mándaselo a quien entrena contigo. Guárdalo. 📌
+
+#gym #suplementoschile #creatina #caldera #copiapo
+- 8 dic · 6 PM · Publicados/2026-12-08_cual_te_dura_mas.mp4 (ranking con contador / odómetro, 15 s) · entregado el 7 dic. Texto:
+
+¿Cuál te dura más? 🏛️ Creatina a 5 g al día:
+
+Creatina USN 300 g → 60 días
+MuscleTech Platinum uva 392 g → 60 días
+MuscleTech Platinum 400 g → 80 días
+Finaflex 1 kg → 200 días
 
 Pídelo por DM 📩 Delivery en Caldera $1.500 · envíos a todo Chile.
 
