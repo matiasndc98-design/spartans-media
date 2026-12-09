@@ -262,7 +262,7 @@ Pídelo por DM 📩 Delivery en Caldera $1.500 · envíos a todo Chile.
 Mándaselo a quien entrena contigo. Guárdalo. 📌
 
 #gym #suplementoschile #creatina #caldera #copiapo
-- 8 dic · 6 PM · Publicados/2026-12-08_cual_te_dura_mas.mp4 (ranking con contador / odómetro, 15 s) · entregado el 7 dic. Texto:
+- 8 dic · 6 PM · Publicados/2026-12-08_cual_te_dura_mas.mp4 (ranking con contador / odómetro, 15 s) · entregado el 7 dic; sin confirmación de "subido", reenviado el 9 dic para jue 10 dic 6 PM (regla del 7 dic). Texto:
 
 ¿Cuál te dura más? 🏛️ Creatina a 5 g al día:
 
