@@ -89,3 +89,14 @@
   1. Reconectar Instagram en Metricool es lo primero: cada "QUÉ SUBIR MAÑANA" abre con ese pedido y el enlace. Apenas vuelva, se reanudan lun/mié/vie/sáb 10 AM automáticos.
   2. Medir a mano mientras tanto: captura de Estadísticas de Instagram (7 días) el domingo y "subido" cada día; si no confirma en 3 días, se repite la pieza no confirmada en vez de hacer una nueva.
   3. La primera pieza automática al reconectar será un panorámico con número comparativo en la portada; se mantiene el llamado "Mándaselo a quien entrena contigo. Guárdalo."
+
+## Lunes 14 dic 2026 · semana 7–13 dic (vs 30 nov–6 dic)
+
+- **Sin datos por segunda semana: Instagram sigue desconectado de Metricool.** getBrandSettings responde "sin redes conectadas" y las métricas devuelven 0 (seguidores, alcance, visualizaciones, contenido total). No hay seguidores, alcance, visitas al perfil, interacciones ni datos de historias (respuestas, salidas) que informar ni comparar; no se inventan.
+- Planificador de Metricool: diciembre sin nada programado ni publicado (0 de 20). Robot gratis: GitHub Actions corre bien, pero la cola está vacía (secretos sin confirmar).
+- **Mejor:** no se puede medir. Lo único con señal: ninguna; el dueño no ha respondido "subido" ni mandado captura desde el 28 nov.
+- **Peor:** la semana completa (creatina): 3 piezas principales nuevas + 3 reenvíos + 12 historias entregadas a mano sin confirmación de publicación. Seguir produciendo sin saber si sale no suma.
+- **Ajustes para esta semana (14–20 dic, proteína), ya en CLAUDE.md:**
+  1. Pausa de piezas nuevas hasta que el dueño responda algo: cada día se reenvía la pieza pendiente más reciente, empezando por el panorámico "Proteína por scoop".
+  2. "QUÉ SUBIR MAÑANA" en 3 líneas: reconectar Metricool **o** activar el robot (IG_TOKEN e IG_USER_ID), la pieza del día, y responder "subido".
+  3. Primera pieza automática al reconectar: "Proteína por scoop" (portada 22 · 25 · 30) a las 10 AM del siguiente día automático; desde ahí se retoman piezas nuevas.
