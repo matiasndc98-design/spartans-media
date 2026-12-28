@@ -100,3 +100,14 @@
   1. Pausa de piezas nuevas hasta que el dueño responda algo: cada día se reenvía la pieza pendiente más reciente, empezando por el panorámico "Proteína por scoop".
   2. "QUÉ SUBIR MAÑANA" en 3 líneas: reconectar Metricool **o** activar el robot (IG_TOKEN e IG_USER_ID), la pieza del día, y responder "subido".
   3. Primera pieza automática al reconectar: "Proteína por scoop" (portada 22 · 25 · 30) a las 10 AM del siguiente día automático; desde ahí se retoman piezas nuevas.
+
+## Lunes 28 dic 2026 · semana 21–27 dic (vs 14–20 dic)
+
+- **Sin datos por tercera semana: Instagram sigue desconectado de Metricool.** getBrandSettings: "sin redes conectadas"; seguidores, alcance, visualizaciones, visitas al perfil, interacciones, cuentas que interactuaron e historias (alcance, respuestas, salidas) devuelven 0 o vacío, también para la semana previa. No hay números que comparar; no se inventan. (El informe del lun 21 dic no se generó.)
+- Planificador: diciembre 0 de 20 y nada programado hacia enero. Robot gratis: GitHub Actions corre (ejecuciones "success" hasta hoy), pero la cola está vacía.
+- **Mejor:** no se puede medir. El dueño no ha respondido "subido", ni captura, ni secretos del robot desde el 28 nov (un mes).
+- **Peor:** la semana completa: 7 paquetes diarios de reenvío (panorámico "Proteína por scoop", reel "¿Cuál te dura más?", foto uva, carrusel "Creatina. Lo justo.") sin ninguna confirmación. Los mensajes diarios sin respuesta ya no están sirviendo.
+- **Ajustes para esta semana (28 dic–3 ene), ya en CLAUDE.md:**
+  1. Menos mensajes: mientras no responda, paquete solo lunes, miércoles y viernes; los demás días, nada.
+  2. Pedido de una palabra al inicio de cada mensaje: "Responde SÍ si sigues usando estos paquetes (o NO para pausarlos)"; cualquier respuesta levanta la pausa.
+  3. Enero trae cupo nuevo en Metricool (0 de 20): al reconectar, primero "Proteína por scoop" a las 10 AM del siguiente día automático y se retoman lun/mié/vie/sáb.
